@@ -1,0 +1,53 @@
+HELP.md
+
+# Backend build and runtime
+target/
+build/
+out/
+data/
+logs/
+*.log
+application-local.yml
+src/main/resources/application-local.yml
+
+# Frontend build and runtime
+node_modules/
+dist/
+dist-ssr/
+typings/
+wwwroot/*.js
+
+# Local environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# IDE and editors
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
